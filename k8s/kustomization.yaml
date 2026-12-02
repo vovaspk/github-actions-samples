@@ -8,4 +8,4 @@ namespace: hello-gitops
 images:
 - name: hello-gitops
   newName: kousei2413/hello-gitops
-  newTag: ef784bbe21d036c8df246cae95c50c851ed614bf
+  newTag: a9cf4eb2801d5e728bf8bb66fd6d2eb18e41a5ac
